@@ -1,4 +1,5 @@
-
+> **Note:** All images in this manual are hosted on GitHub’s online servers.  
+> Please ensure you have an active internet connection to view them properly.
 # An Interactive Web Portal to Facilitate Non-Confidential Medical Data Sharing on Keratoconus (KC)
 ## System Usage Documentation ()
 ###  Login User Guide
